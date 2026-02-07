@@ -1,0 +1,127 @@
+# ═══════════════════════════════════════════════════════════════
+# .gitignore - Banco de Dados II - UniRN
+# ═══════════════════════════════════════════════════════════════
+
+# ───────────────────────────────────────────────────────────────
+# Arquivos de Banco de Dados
+# ───────────────────────────────────────────────────────────────
+
+# PostgreSQL
+*.sql~
+*.sql.backup
+postgres_data/
+pg_log/
+
+# DBeaver
+.dbeaver/
+*.bak
+
+# Dumps
+*.dump
+*.dmp
+*.tar
+
+# ───────────────────────────────────────────────────────────────
+# Trabalhos dos Alunos (Se usar PR para entrega)
+# ───────────────────────────────────────────────────────────────
+
+# Descomente se quiser ignorar trabalhos locais
+# atividades/*/trabalhos/
+# atividades/*/entregaveis/
+
+# ───────────────────────────────────────────────────────────────
+# Soluções (Gabaritos) - IMPORTANTE!
+# ───────────────────────────────────────────────────────────────
+
+# Mantenha gabaritos em branch separada ou repositório privado
+atividades/*/solucoes/
+**/gabarito*
+**/resposta*
+**/solucao*
+
+# ───────────────────────────────────────────────────────────────
+# IDEs e Editores
+# ───────────────────────────────────────────────────────────────
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# JetBrains (DataGrip, IntelliJ)
+.idea/
+*.iml
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# ───────────────────────────────────────────────────────────────
+# Sistema Operacional
+# ───────────────────────────────────────────────────────────────
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ───────────────────────────────────────────────────────────────
+# Documentos Temporários
+# ───────────────────────────────────────────────────────────────
+
+# Microsoft Office
+~$*.doc*
+~$*.xls*
+~$*.ppt*
+*.tmp
+
+# LibreOffice
+.~lock.*
+
+# PDF temporários
+*.pdf~
+
+# ───────────────────────────────────────────────────────────────
+# Logs e Caches
+# ───────────────────────────────────────────────────────────────
+
+*.log
+*.cache
+logs/
+temp/
+tmp/
+
+# ───────────────────────────────────────────────────────────────
+# Dados Sensíveis
+# ───────────────────────────────────────────────────────────────
+
+# Nunca versione senhas ou credenciais!
+.env
+.env.local
+credentials.txt
+passwords.txt
+secrets.txt
+config_local.ini
+
+# ───────────────────────────────────────────────────────────────
+# Arquivos Grandes
+# ───────────────────────────────────────────────────────────────
+
+# Evite versionar datasets muito grandes
+# Use Git LFS ou links externos para arquivos >50MB
+*.csv.large
+*.sql.large
+datasets_grandes/
